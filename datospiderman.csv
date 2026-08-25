@@ -1,0 +1,9 @@
+Componente_Tecnologico,Subsistema,Voltaje_Operacion_V,Corriente_Pico_A,Frecuencia_GHz,Eficiencia_Porcentaje
+Lanzarredes_Electroestatico,Actuadores y Mecanica,5.0,15.0,0.0,88.5
+Lente_HUD_Biometrico,Sistemas Embebidos,3.3,0.45,0.0,92.0
+Traje_Nanotecnologico_v4,Ciencia de Materiales,12.0,8.5,0.0,79.5
+Modulo_IA_Lyla_V2,Procesamiento de Señales,1.8,1.2,2.4,95.
+Sensor_Proximidad_Hertziano,RF y Microondas,3.3,0.15,5.8,85.0
+Dispositivo_Camuflaje_Activo,Optoelectronica,24.0,4.2,0.0,74.0
+Bateria_Mini_Fusion_Graphene,Potencia y Energia,0.0,50.0,0.0,98.5
+Filtro_Frecuencia_Antisonico,Filtros Analogicos,5.0,0.05,0.15,91.0
